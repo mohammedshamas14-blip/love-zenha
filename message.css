@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: 'Playfair Display', serif;
+    background: url("us.jpeg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+/* ===== CLEAN PREMIUM NAVBAR ===== */
+
+.navbar {
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;   /* reduced size */
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* GOLD ONLY WHEN ACTIVE */
+.navbar a.active {
+    color: #d4af37;  /* gold */
+}
+
+/* GOLD LINE UNDER ACTIVE */
+.navbar a.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    left: 0;
+    bottom: -6px;
+    background: #d4af37;
+}
+/* Dark overlay */
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    top: 0;
+    left: 0;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+}
+
+
+.names {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.7);
+}
+
+.lines p {
+    font-size: 24px;
+    margin: 15px 0;
+    letter-spacing: 1px;
+    line-height: 1.6;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+
